@@ -1,12 +1,10 @@
-# Quinta website
+# Quinta
 
-The public pages of the Quinta app for Mac, plain HTML served by GitHub Pages from the root of `main`.
+Draw your home to measure and see it as a 3D model, offline on your Mac.
 
-| Page | App Store Connect field |
-|---|---|
-| `privacy/` | Privacy Policy URL |
-| `support/` | Support URL |
-| `/` | Marketing URL (optional) |
+- [Website](https://artemshuba.github.io/quintaapp/)
+- [Support](https://artemshuba.github.io/quintaapp/support/)
+- [Privacy Policy](https://artemshuba.github.io/quintaapp/privacy/)
 
-When the app starts handling data differently, update `privacy/index.html` and its date first, and the
-App Privacy answers in App Store Connect with it.
+This repository holds the website. To report a problem or suggest something,
+[open an issue](https://github.com/artemshuba/quintaapp/issues/new).
