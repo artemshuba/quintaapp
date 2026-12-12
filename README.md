@@ -1,8 +1,10 @@
 # Quinta
 
-Draw your home to measure and see it as a 3D model, offline on your Mac.
+Design your home on the Mac. Lay out the rooms, try furniture and finishes, and see the result
+as a detailed 3D model.
 
 - [Website](https://artemshuba.github.io/quintaapp/)
+- [Download for Mac](https://github.com/artemshuba/quintaapp/releases/latest/download/Quinta.dmg)
 - [Support](https://artemshuba.github.io/quintaapp/support/)
 - [Privacy Policy](https://artemshuba.github.io/quintaapp/privacy/)
 

@@ -112,6 +112,54 @@ footer {
     font-size: 14px;
 }
 
+.small { font-size: 14px; }
+
+/* The one button is ink on paper, as the app's primary buttons are. */
+.download {
+    display: inline-block;
+    padding: 11px 26px;
+    border-radius: 999px;
+    background: var(--text);
+    color: var(--sheet);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.download:hover { opacity: 0.85; }
+
+/* The home page is wider than a sheet of text, and its pictures lie on the page itself. */
+.home header, .home main, .home footer { max-width: 1088px; }
+.home main { padding: 0 24px; border-radius: 0; background: none; }
+.home .hero { padding: 28px 0 44px; }
+.home .hero h1 { font-size: 44px; line-height: 1.15; }
+.home .hero .lead { max-width: 560px; margin: 0 auto 26px; color: var(--quiet); }
+.home .hero .download { margin-bottom: 0; }
+
+/* A window picture: its corners are cut to the window's own radius. */
+picture.shot { display: block; }
+
+img.shot, picture.shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1.5% / 2.4%;
+    box-shadow: 0 0 0 1px var(--line), 0 18px 48px rgb(0 0 0 / 0.16);
+}
+
+.home section { margin-top: 96px; }
+.home section .words { max-width: 560px; margin: 0 auto 28px; text-align: center; }
+.home section h2 { margin: 0 0 8px; font-size: 28px; font-weight: 500; font-stretch: 125%; }
+.home section .words p { color: var(--quiet); }
+.home section.plain .words { text-align: left; }
+.home section.plain h2 { text-align: center; }
+.home section.plain ul { margin: 18px 0; }
+
+.closing { margin: 72px 0 40px; text-align: center; }
+
 @media (max-width: 728px) {
     main { margin: 0 12px; padding: 28px 22px 20px; }
+    .home main { margin: 0; padding: 0 16px; }
+    .home .hero h1 { font-size: 32px; }
+    .home section { margin-top: 64px; }
+    .home section h2 { font-size: 24px; }
 }

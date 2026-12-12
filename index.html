@@ -3,12 +3,17 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Quinta</title>
-    <meta name="description" content="Draw your home to measure and see it as a 3D model, offline on your Mac.">
+    <title>Quinta – Design Your Home</title>
+    <meta name="description" content="Design your home on the Mac. Lay out the rooms, try furniture and finishes, and see the result as a detailed 3D model.">
+    <meta property="og:title" content="Quinta – Design Your Home">
+    <meta property="og:description" content="Floor plans and 3D interiors on the Mac. No account, nothing leaves your Mac.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://artemshuba.github.io/quintaapp/">
+    <meta property="og:image" content="https://artemshuba.github.io/quintaapp/shots/design.webp">
     <link rel="icon" href="./icon.png">
     <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body class="home">
 <header>
     <a class="name" href="./"><img src="./icon.png" alt="">Quinta</a>
     <nav><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav>
@@ -16,9 +21,64 @@
 <main>
 <div class="hero">
     <img src="./icon.png" alt="Quinta app icon">
-    <h1>Quinta</h1>
-    <p class="lead">Draw your home to measure and see it as a calm 3D model. Furnish it, choose its finishes, and show it as an image.</p>
-    <p class="quiet">A native Mac app that works offline. No account, no analytics.</p>
+    <h1>Design your home</h1>
+    <p class="lead">Lay out the rooms, try furniture and finishes, and see the result as a detailed 3D model.</p>
+    <p><a class="download" href="https://github.com/artemshuba/quintaapp/releases/latest/download/Quinta.dmg">Download for Mac</a></p>
+    <p class="quiet small">Version 1.0 · macOS 27 or later · Apple silicon</p>
+</div>
+
+<picture class="shot">
+    <source srcset="./shots/design-dark.webp" media="(prefers-color-scheme: dark)">
+    <img src="./shots/design.webp" width="2080" height="1300" alt="A one-bedroom apartment as a 3D model in Quinta, with the nearest walls stepped aside">
+</picture>
+
+<section>
+    <div class="words">
+        <h2>Plan</h2>
+        <p>Draw rooms and walls with exact dimensions, and add doors, windows and passages. Wall lengths and room areas show as you draw.</p>
+    </div>
+    <img class="shot" src="./shots/plan.webp" width="2080" height="1300" loading="lazy" alt="The apartment's floor plan with a sofa selected">
+</section>
+
+<section>
+    <div class="words">
+        <h2>Furnish</h2>
+        <p>Furniture for every room: sofas, armchairs, chairs, tables, beds, storage, bathrooms and appliances. Resize any piece to the dimensions you need.</p>
+    </div>
+    <img class="shot" src="./shots/furnish.webp" width="2080" height="1300" loading="lazy" alt="A bedroom in 3D with the bed selected and its sizes in the inspector">
+</section>
+
+<section>
+    <div class="words">
+        <h2>Materials</h2>
+        <p>Wood floors, tiles, stone, painted walls, plaster, fabrics and leather, each in several tones and finishes.</p>
+    </div>
+    <img class="shot" src="./shots/materials.webp" width="2080" height="1300" loading="lazy" alt="A living room in 3D with its floor and wall finishes in the inspector">
+</section>
+
+<section>
+    <div class="words">
+        <h2>Kitchens</h2>
+        <p>Build a kitchen from cabinet modules that snap together and share one style.</p>
+    </div>
+    <img class="shot" src="./shots/kitchen.webp" width="2080" height="1300" loading="lazy" alt="A kitchen in 3D with a sink cabinet selected">
+</section>
+
+<section class="plain">
+    <div class="words">
+        <h2>Private and offline</h2>
+        <ul>
+            <li>No account, and no data collected. Nothing leaves your computer.</li>
+            <li>Projects are ordinary files, with previews in Finder and Quick Look.</li>
+            <li>Light and dark appearance.</li>
+        </ul>
+        <p class="quiet">Version 1.0 covers single-storey homes.</p>
+    </div>
+</section>
+
+<div class="closing">
+    <p><a class="download" href="https://github.com/artemshuba/quintaapp/releases/latest/download/Quinta.dmg">Download for Mac</a></p>
+    <p class="quiet small">Open the disk image and drag Quinta to Applications.</p>
 </div>
 </main>
 <footer>© 2026 Artem Shuba</footer>
